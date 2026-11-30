@@ -74,7 +74,7 @@ export function renderPaymentSummary() {
         console.log(order);
         addOrder(order);
       } catch (error) {
-        console.log('Unexpected error. Please try again later.');
+        console.log('Unexpected error. Please try again later...');
       }
       window.location.href = 'orders.html';
     });
